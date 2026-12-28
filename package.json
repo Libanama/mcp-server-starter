@@ -1,0 +1,26 @@
+{
+  "name": "mcp-server-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly TypeScript starter for building MCP (Model Context Protocol) servers.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "npx tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "inspect": "npx @modelcontextprotocol/inspector npx tsx src/server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  }
+}

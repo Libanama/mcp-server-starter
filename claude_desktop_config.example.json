@@ -1,0 +1,28 @@
+{
+  "_comment": [
+    "EXAMPLE ONLY: do not copy this whole file into Claude Desktop.",
+    "Copy the \"mcpServers\" block for your system into claude_desktop_config.json, and replace the path with the absolute path to src/server.ts on your machine.",
+    "If your config already has an \"mcpServers\" block, add only the \"mcp-server-starter\" entry to it.",
+    "JSON does not allow real comments, so these notes are stored in \"_comment\" keys."
+  ],
+
+  "macOS": {
+    "_comment": "Open the file with Settings > Developer > Edit Config in Claude Desktop.",
+    "mcpServers": {
+      "mcp-server-starter": {
+        "command": "npx",
+        "args": ["tsx", "/Users/you/mcp-server-starter/src/server.ts"]
+      }
+    }
+  },
+
+  "Windows": {
+    "_comment": "Open the file with Settings > Developer > Edit Config in Claude Desktop. npx is a script on Windows, so it is started through cmd /c. Use / or \\\\ in the path, never a single \\.",
+    "mcpServers": {
+      "mcp-server-starter": {
+        "command": "cmd",
+        "args": ["/c", "npx", "tsx", "C:/Users/you/mcp-server-starter/src/server.ts"]
+      }
+    }
+  }
+}

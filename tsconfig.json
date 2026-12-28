@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    // Native ES modules, resolved the way Node.js does it.
+    // This is why relative imports must end in ".js", even in .ts files.
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+
+    // src/server.ts -> dist/server.js
+    "rootDir": "src",
+    "outDir": "dist",
+
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["src"]
+}
